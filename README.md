@@ -17,5 +17,5 @@ Welcome to my Data Analysis portfolio. This repository showcases seven end-to-en
 ---
 
 ### Contact & Profiles
-- **LinkedIn:** [Alaa Eldin Ali Hassan]([https://linkedin.com](https://www.linkedin.com/in/alaa-elshemy-759801394/)
+- **LinkedIn:** [Alaa Eldin Ali Hassan](https://www.linkedin.com/in/alaa-elshemy-759801394/)
 - **GitHub:** [alaaeldinelshemy1-commits](https://github.com/alaaeldinelshemy1-commits/SQL-Data-Analysis-Portfolio)
